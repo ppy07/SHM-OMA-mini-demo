@@ -1,0 +1,7 @@
+Quantity,Value
+True k2 scale,0.75
+Estimated k2 scale,0.7163830871990882
+True k2 stiffness loss [%],25.0
+Estimated k2 stiffness loss [%],28.361691280091183
+Virtual sensing relative RMSE,0.31689386274155956
+Virtual sensing correlation,0.9506033557601082
